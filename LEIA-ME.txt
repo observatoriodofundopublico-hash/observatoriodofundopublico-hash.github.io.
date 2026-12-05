@@ -1,0 +1,82 @@
+SITE DO OBSERVATÓRIO DO FUNDO PÚBLICO (OFP) · PRONTO PARA HOSPEDAR
+=====================================================================
+
+O QUE TEM NESTA PASTA
+---------------------
+index.html                     a página inteira do site (textos, estilos e funções)
+logo-ofp.webp                  logo do OFP (cabeçalho e rodapé)
+favicon.png                    ícone que aparece na aba do navegador
+apple-touch-icon.png           ícone quando alguém salva o site na tela do celular
+compartilhar.jpg               imagem que aparece quando o link é enviado no WhatsApp
+galeria-*.webp                 fotos da galeria (versão leve e versão "grande" para ampliar)
+galeria-*-capa.webp            capas dos vídeos
+galeria-*.mp4                  vídeos da galeria, já compactados
+LEIA-ME.txt                    este guia
+
+Tudo fica solto na mesma pasta, sem subpastas. Isso facilita enviar
+os arquivos até pelo celular.
+
+Os vídeos só começam a baixar quando alguém aperta o play, então
+a página abre rápido mesmo em internet de celular.
+
+ENDEREÇO DO SITE
+----------------
+Conta do GitHub: observatoriodofundopublico-hash
+Endereço final:  https://observatoriodofundopublico-hash.github.io
+A imagem de prévia do WhatsApp já aponta para esse endereço.
+
+
+OPÇÃO 1 (RECOMENDADA): GITHUB PAGES, GRÁTIS E SEM PRAZO
+-------------------------------------------------------
+Endereço final: https://observatoriodofundopublico-hash.github.io
+
+1. Entre na conta do OFP no GitHub (já criada).
+
+2. Crie o repositório: no canto superior direito, clique em "+" e depois
+   em "New repository".
+   - Repository name: observatoriodofundopublico-hash.github.io
+   - Marque "Public" (público).
+   - Marque "Add README".
+   - Clique em "Create repository".
+
+3. Envie os arquivos: na página do repositório, clique em "Add file" e depois em
+   "Upload files". Arraste (ou selecione) TODOS os arquivos desta pasta,
+   inclusive o index.html. Embaixo, clique em "Commit changes".
+   No celular: primeiro extraia o .zip no app Arquivos, depois selecione
+   os arquivos de uma vez.
+
+4. Ligue o site: clique em "Settings" e depois em "Pages" (na barra lateral).
+   Em "Build and deployment":
+   - Source: "Deploy from a branch"
+   - Branch: "main" e pasta "/ (root)". Clique em "Save".
+
+5. Espere alguns minutos (pode levar até 10) e abra
+   https://observatoriodofundopublico-hash.github.io. Pronto, o site está aberto para todos.
+
+PARA ATUALIZAR DEPOIS: repita o passo 3 com os arquivos novos. Arquivos com
+o mesmo nome são substituídos.
+
+
+OPÇÃO 2 (MAIS RÁPIDA): NETLIFY DROP, NO AR EM SEGUNDOS
+------------------------------------------------------
+1. No computador, abra https://app.netlify.com/drop
+2. Arraste esta pasta inteira (ou o arquivo .zip) para a área indicada.
+3. Em segundos aparece um endereço terminado em .netlify.app.
+4. IMPORTANTE: crie a conta e clique para "reivindicar" (claim) o site logo em
+   seguida. Sites não reivindicados são apagados depois de pouco tempo.
+5. Confira se o site está como PÚBLICO nas configurações do projeto.
+   Em contas novas, ele pode vir privado.
+Para atualizar: no painel do site, em "Production deploys", arraste a pasta nova.
+Observação: o plano grátis da Netlify funciona por créditos. Um site
+pequeno como este gasta pouco, mas o site pode ser pausado se os
+créditos do mês acabarem.
+
+
+DEPOIS QUE O SITE ESTIVER NO AR
+-------------------------------
+- Teste a prévia: mande o link para você mesmo no WhatsApp. A imagem pode
+  demorar um pouco para aparecer na primeira vez.
+- Domínio próprio (ex.: ofp.ufdpar.edu.br ou um .com.br): os dois serviços
+  aceitam. Peça ao setor de TI da UFDPar ou configure em Settings > Pages
+  > "Custom domain" (GitHub). Se mudar o endereço, atualize também as linhas
+  "og:url" e "og:image" do index.html.
